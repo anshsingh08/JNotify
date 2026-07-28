@@ -1,0 +1,56 @@
+HELP.md
+
+### Environment Files ###
+.env
+.env.local
+.env.*.local
+
+### Vaadin ###
+node_modules/
+frontend/generated/
+dev-bundle/
+/src/main/bundles/
+.vaadin/
+
+### Maven ###
+target/
+.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Temp ###
+*.log
+temp.txt
+
+### STS ###
+.apt_generated
+.factorypath
+.settings
+.sts4-cache
+
+### AI ###
+.gemini
