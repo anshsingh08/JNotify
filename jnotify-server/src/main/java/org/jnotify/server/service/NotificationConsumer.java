@@ -1,6 +1,5 @@
 package org.jnotify.server.service;
 
-import lombok.RequiredArgsConstructor;
 import org.jnotify.common.model.NotificationRequest;
 import org.simplejavamail.api.mailer.Mailer;
 import org.simplejavamail.email.EmailBuilder;
@@ -11,12 +10,15 @@ import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
 
 @Service
-@RequiredArgsConstructor
 public class NotificationConsumer {
 
     private static final Logger log = LoggerFactory.getLogger(NotificationConsumer.class);
 
     private final Mailer mailer;
+
+    public NotificationConsumer(Mailer mailer) {
+        this.mailer = mailer;
+    }
 
     @Value("${jnotify.smtp.domain}")
     private String domain;
